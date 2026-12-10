@@ -20,6 +20,7 @@ solving problems on it, then building a small project to lock it in.
 | 06 | [Shopping List Manager](06-shopping-list-manager) | Interactive menu-driven shopping list | `while True`, validation, `enumerate` |
 | 07 | [Caesar Cipher](07-caesar-cipher) | Encrypts text with a shift key | functions, `ord` / `chr`, `% 26` |
 | 08 | [Caesar Decryption](08-caesar-decryption) | Reverses the Caesar cipher | functions, negative shift, `% 26` |
+| 09 | [Python Tasks Part 1: Conditions](09-python-tasks-part1) | Five condition exercises in one program | `if / elif / else`, `and` / `or`, `%` |
 
 ## Skills these cover
 
