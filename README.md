@@ -21,6 +21,7 @@ solving problems on it, then building a small project to lock it in.
 | 07 | [Caesar Cipher](07-caesar-cipher) | Encrypts text with a shift key | functions, `ord` / `chr`, `% 26` |
 | 08 | [Caesar Decryption](08-caesar-decryption) | Reverses the Caesar cipher | functions, negative shift, `% 26` |
 | 09 | [Python Tasks Part 1: Conditions](09-python-tasks-part1) | Five condition exercises in one program | `if / elif / else`, `and` / `or`, `%` |
+| 10 | [Python Tasks Part 2: Loops & Functions](10-python-tasks-part2) | Two tasks on loops and functions, one file each | `for`, `range` with a negative step, `def` |
 
 ## Skills these cover
 
