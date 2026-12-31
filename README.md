@@ -22,6 +22,7 @@ solving problems on it, then building a small project to lock it in.
 | 08 | [Caesar Decryption](08-caesar-decryption) | Reverses the Caesar cipher | functions, negative shift, `% 26` |
 | 09 | [Python Tasks Part 1: Conditions](09-python-tasks-part1) | Five condition exercises in one program | `if / elif / else`, `and` / `or`, `%` |
 | 10 | [Python Tasks Part 2: Loops & Functions](10-python-tasks-part2) | Two tasks on loops and functions, one file each | `for`, `range` with a negative step, `def` |
+| 11 | [Food and Drink Menu](11-food-and-drink-menu) | Lets the user choose two food or drink items and totals the prices | `match` and `case`, input validation, `try` and `except` |
 
 ## Skills these cover
 
@@ -37,8 +38,7 @@ algorithms (in progress), Git and GitHub.
 
 ## How to run
 
-Every project is a single Python file with no dependencies. Python 3.8 or
-newer is enough.
+Most projects run on Python 3.8 or newer; the food and drink menu needs Python 3.10 or newer for its `match` and `case` statements.
 
 ```
 cd 01-age-calculator
